@@ -1,2 +1,9 @@
 # matlab-test
 matlab一些实用资料
+第1章：MATLAB的介绍和安装-scan
+第2章：MATLAB入门知识-scan.pdf
+第3章：MATLAB矩阵的操作-scan.pdf
+第4章：MATLAB程序流程控制-scan.pdf
+第5章：MATLAB文本数据处理入门篇-scan...
+第6章：MATLAB文本数据处理进阶篇-scan...
+.....
